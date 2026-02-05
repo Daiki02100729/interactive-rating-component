@@ -1,0 +1,166 @@
+@charset "utf-8";
+
+:root {
+
+  /* color */
+  --orange-500: hsl(25, 97%, 53%);
+  --white: hsl(0, 100%, 100%);
+  --grey-500: hsl(217, 12%, 63%);
+  --grey-900: hsl(213, 19%, 18%);
+  --grey-950: hsl(216, 12%, 8%);
+
+  /* font */
+  --fs: 15px;
+  --ff: 'Overpass', sans-serif, system-ui;
+  --fw-regular: 400;
+  --fw-bold: 700;
+}
+
+body {
+  font-family: var(--ff);
+  font-size: var(--fs);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: var(--grey-950);
+  color: var(--white);
+  min-height: 100vh;
+}
+
+.card {
+  background: radial-gradient(circle at top left, #232A34, #181E27);
+  border-radius: .8rem;
+  padding: 1.5rem;
+  width: 100%;
+  max-width: 375px;
+  margin-bottom: 2rem;
+}
+
+.logo {
+  display: flex;
+  background: var(--grey-900);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.heading {
+  font-size: 1.8rem;
+  font-weight: var(--fw-bold);
+  margin-bottom: 1rem;
+}
+
+.description {
+  color: var(--grey-500);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.numbers {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.number {
+  background: var(--grey-900);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  color: var(--grey-500);
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  padding-top: 4px;
+  cursor: pointer;
+  transition: all .3s;
+}
+
+.number:hover {
+  background: var(--orange-500);
+  color: var(--grey-950);
+}
+
+.number.selected {
+  background: var(--white);
+  color: var(--grey-950);
+}
+
+.btn-submit {
+  display: inline-block;
+  width: 100%;
+  background: var(--orange-500);
+  padding: 1rem 1.5rem;
+  border-radius: 1rem;
+  border: none;
+  letter-spacing: .2rem;
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all .3s;
+}
+
+.btn-submit:hover {
+  background: var(--white);
+}
+
+/* 完了画面 */
+
+.thank-you-state {
+  text-align: center;
+}
+
+.thank-img img {
+  display: block;
+  margin: 0 auto 2rem;
+}
+
+.result-badge {
+  display: inline-block;
+  background: var(--grey-900);
+  padding: .5rem 1.2rem;
+  border-radius: 2rem;
+  color: var(--orange-500);
+  font-weight: var(--fw-regular);
+  margin-bottom: 3rem;
+  font-size: .8rem;
+}
+
+.thank-heading {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.thank-des {
+  color: var(--grey-500);
+  line-height: 1.6;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+
+.attribution a {
+  color: var(--orange-500);
+  font-weight: var(--fw-bold);
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity .3s;
+}
+
+.attribution a:hover {
+  opacity: .6;
+}
+
+/* js */
+
+.hidden {
+  display: none;
+}
